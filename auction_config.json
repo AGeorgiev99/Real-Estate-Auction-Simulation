@@ -1,0 +1,46 @@
+{
+  "llm_model_name": "llama3.2",
+  "max_properties": 3,
+  "agents": [
+    {
+      "name": "Family Sofia",
+      "budget_eur": 180000,
+      "strategy": "conservative",
+      "preferences": {
+        "preferred_cities": ["Sofia"],
+        "min_size_sqm": 70,
+        "max_price_eur": 180000,
+        "min_rooms": 3,
+        "property_types": ["Apartment", "Maisonette"],
+        "desired_features": ["near park", "near school", "balcony"]
+      }
+    },
+    {
+      "name": "Young Professional",
+      "budget_eur": 130000,
+      "strategy": "aggressive",
+      "preferences": {
+        "preferred_cities": ["Sofia"],
+        "min_size_sqm": 50,
+        "max_price_eur": 130000,
+        "min_rooms": 2,
+        "property_types": ["Apartment", "Studio"],
+        "desired_features": ["close to metro", "large terrace"]
+      }
+    },
+    {
+      "name": "Remote Worker Varna",
+      "budget_eur": 150000,
+      "strategy": "analytical",
+      "preferences": {
+        "preferred_cities": ["Varna"],
+        "min_size_sqm": 60,
+        "max_price_eur": 150000,
+        "min_rooms": 2,
+        "property_types": ["Apartment", "House"],
+        "desired_features": ["near park", "quiet street", "balcony"]
+      }
+    }
+  ]
+}
+

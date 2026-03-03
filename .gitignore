@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/properties/
+data/auction_logs/
+chroma_db/
